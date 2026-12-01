@@ -1,14 +1,14 @@
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=trody&color=92926E&label=⠀+⠀+⠀ᡕᠵデᡁ᠊╾━⠀+⠀⠀+⠀&style=flat">
+<img src="https://komarev.com/ghpvc/?username=trody&color=EDF8CB&label=⠀+⠀+⠀ᡕᠵデᡁ᠊╾━⠀+⠀⠀+⠀&style=flat">
 </p>
 
 <p align="center">
-  <img width="190 height="auto src="https://i.pinimg.com/1200x/bc/bb/d1/bcbbd1a3e7030c80ee2a51dd42390f1e.jpg"/><br>youre just <a href="https://rentry.co/hewwo">rentry</a>bait bro<br>sign my <a href="https://infected.atabook.org/">ata</a> or 1v1 me
+  <img width="250 height="auto src="https://file.garden/Z6h2bh-K9iNK3QVg/image_2026-12-01_235544382.png?v=1796133347167"/>
 </p>
 
 <h5 align="center">
 <details>
-  <summary>⠀♡⠀friends</summary>
+  <summary>⠀♡⠀</summary>
   <table align="center"><caption>
     <tr><td align="center">
    <p align="center">
@@ -21,6 +21,3 @@
   
   </h5>
 
-<p align="center">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=3152hej4rx6alviruqcx4h2xzbqi&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=a1a1a1&bar_color_cover=false" width="200" height="auto">
-</p>
